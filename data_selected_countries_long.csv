@@ -1,0 +1,353 @@
+﻿chart,indicator,source_url,country_code,country_ru,country_en,year,value_litres_pure_alcohol,data_type
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,ROU,Румыния,Romania,2010,17.5438,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,ROU,Румыния,Romania,2011,17.2632,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,ROU,Румыния,Romania,2012,17.165,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,ROU,Румыния,Romania,2013,17.1179,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,ROU,Румыния,Romania,2014,17.047,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,ROU,Румыния,Romania,2015,16.9479,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,ROU,Румыния,Romania,2016,16.9488,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,ROU,Румыния,Romania,2017,17.0758,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,ROU,Румыния,Romania,2018,17.137,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,ROU,Румыния,Romania,2019,16.9967,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,ROU,Румыния,Romania,2020,16.9321,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,ROU,Румыния,Romania,2021,16.8804,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,ROU,Румыния,Romania,2022,17.0839,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,ROU,Румыния,Romania,2023,17.0661,actual
+1_voz_total,SA_0000001818,https://ghoapi.azureedge.net/api/SA_0000001818,ROU,Румыния,Romania,2024,16.9137,projection
+1_voz_total,SA_0000001818,https://ghoapi.azureedge.net/api/SA_0000001818,ROU,Румыния,Romania,2025,16.942,projection
+1_voz_total,SA_0000001818,https://ghoapi.azureedge.net/api/SA_0000001818,ROU,Румыния,Romania,2026,17.0192,projection
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,GEO,Грузия,Georgia,2010,15.1958,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,GEO,Грузия,Georgia,2011,15.4614,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,GEO,Грузия,Georgia,2012,15.4024,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,GEO,Грузия,Georgia,2013,15.3429,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,GEO,Грузия,Georgia,2014,15.3061,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,GEO,Грузия,Georgia,2015,15.3021,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,GEO,Грузия,Georgia,2016,15.3065,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,GEO,Грузия,Georgia,2017,15.3034,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,GEO,Грузия,Georgia,2018,15.2808,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,GEO,Грузия,Georgia,2019,14.8933,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,GEO,Грузия,Georgia,2020,14.5761,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,GEO,Грузия,Georgia,2021,14.3369,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,GEO,Грузия,Georgia,2022,14.4449,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,GEO,Грузия,Georgia,2023,14.395,actual
+1_voz_total,SA_0000001818,https://ghoapi.azureedge.net/api/SA_0000001818,GEO,Грузия,Georgia,2024,14.8771,projection
+1_voz_total,SA_0000001818,https://ghoapi.azureedge.net/api/SA_0000001818,GEO,Грузия,Georgia,2025,14.9938,projection
+1_voz_total,SA_0000001818,https://ghoapi.azureedge.net/api/SA_0000001818,GEO,Грузия,Georgia,2026,15.021,projection
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,LVA,Латвия,Latvia,2010,12.5811,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,LVA,Латвия,Latvia,2011,12.5677,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,LVA,Латвия,Latvia,2012,12.5856,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,LVA,Латвия,Latvia,2013,12.5982,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,LVA,Латвия,Latvia,2014,12.6034,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,LVA,Латвия,Latvia,2015,12.6902,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,LVA,Латвия,Latvia,2016,12.9805,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,LVA,Латвия,Latvia,2017,13.2171,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,LVA,Латвия,Latvia,2018,13.5744,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,LVA,Латвия,Latvia,2019,14.0751,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,LVA,Латвия,Latvia,2020,14.6861,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,LVA,Латвия,Latvia,2021,14.6311,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,LVA,Латвия,Latvia,2022,14.4912,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,LVA,Латвия,Latvia,2023,14.1802,actual
+1_voz_total,SA_0000001818,https://ghoapi.azureedge.net/api/SA_0000001818,LVA,Латвия,Latvia,2024,13.0291,projection
+1_voz_total,SA_0000001818,https://ghoapi.azureedge.net/api/SA_0000001818,LVA,Латвия,Latvia,2025,13.069,projection
+1_voz_total,SA_0000001818,https://ghoapi.azureedge.net/api/SA_0000001818,LVA,Латвия,Latvia,2026,13.2945,projection
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,PRT,Португалия,Portugal,2010,12.4079,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,PRT,Португалия,Portugal,2011,11.857,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,PRT,Португалия,Portugal,2012,11.3286,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,PRT,Португалия,Portugal,2013,11.1195,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,PRT,Португалия,Portugal,2014,11.3269,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,PRT,Португалия,Portugal,2015,11.7301,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,PRT,Португалия,Portugal,2016,12.0986,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,PRT,Португалия,Portugal,2017,12.3892,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,PRT,Португалия,Portugal,2018,12.4039,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,PRT,Португалия,Portugal,2019,12.1422,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,PRT,Португалия,Portugal,2020,12.2324,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,PRT,Португалия,Portugal,2021,12.8561,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,PRT,Португалия,Portugal,2022,13.5599,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,PRT,Португалия,Portugal,2023,13.7459,actual
+1_voz_total,SA_0000001818,https://ghoapi.azureedge.net/api/SA_0000001818,PRT,Португалия,Portugal,2024,10.2474,projection
+1_voz_total,SA_0000001818,https://ghoapi.azureedge.net/api/SA_0000001818,PRT,Португалия,Portugal,2025,10.5899,projection
+1_voz_total,SA_0000001818,https://ghoapi.azureedge.net/api/SA_0000001818,PRT,Португалия,Portugal,2026,10.4789,projection
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,CZE,Чехия,Czechia,2010,13.9578,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,CZE,Чехия,Czechia,2011,13.7771,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,CZE,Чехия,Czechia,2012,13.7324,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,CZE,Чехия,Czechia,2013,13.7851,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,CZE,Чехия,Czechia,2014,13.7566,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,CZE,Чехия,Czechia,2015,13.8685,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,CZE,Чехия,Czechia,2016,13.8575,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,CZE,Чехия,Czechia,2017,13.9233,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,CZE,Чехия,Czechia,2018,13.9612,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,CZE,Чехия,Czechia,2019,13.9317,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,CZE,Чехия,Czechia,2020,13.8207,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,CZE,Чехия,Czechia,2021,13.7001,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,CZE,Чехия,Czechia,2022,13.6309,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,CZE,Чехия,Czechia,2023,13.5163,actual
+1_voz_total,SA_0000001818,https://ghoapi.azureedge.net/api/SA_0000001818,CZE,Чехия,Czechia,2024,13.1194,projection
+1_voz_total,SA_0000001818,https://ghoapi.azureedge.net/api/SA_0000001818,CZE,Чехия,Czechia,2025,13.4014,projection
+1_voz_total,SA_0000001818,https://ghoapi.azureedge.net/api/SA_0000001818,CZE,Чехия,Czechia,2026,13.3848,projection
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,BGR,Болгария,Bulgaria,2010,11.8154,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,BGR,Болгария,Bulgaria,2011,11.959,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,BGR,Болгария,Bulgaria,2012,12.0589,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,BGR,Болгария,Bulgaria,2013,11.9542,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,BGR,Болгария,Bulgaria,2014,12.0389,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,BGR,Болгария,Bulgaria,2015,12.1846,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,BGR,Болгария,Bulgaria,2016,12.4898,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,BGR,Болгария,Bulgaria,2017,12.6898,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,BGR,Болгария,Bulgaria,2018,12.8815,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,BGR,Болгария,Bulgaria,2019,12.9695,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,BGR,Болгария,Bulgaria,2020,13.0196,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,BGR,Болгария,Bulgaria,2021,13.0876,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,BGR,Болгария,Bulgaria,2022,13.182,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,BGR,Болгария,Bulgaria,2023,13.2465,actual
+1_voz_total,SA_0000001818,https://ghoapi.azureedge.net/api/SA_0000001818,BGR,Болгария,Bulgaria,2024,11.919,projection
+1_voz_total,SA_0000001818,https://ghoapi.azureedge.net/api/SA_0000001818,BGR,Болгария,Bulgaria,2025,11.9935,projection
+1_voz_total,SA_0000001818,https://ghoapi.azureedge.net/api/SA_0000001818,BGR,Болгария,Bulgaria,2026,12.0977,projection
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,MDA,Молдова,Republic of Moldova,2010,10.6008,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,MDA,Молдова,Republic of Moldova,2011,11.3561,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,MDA,Молдова,Republic of Moldova,2012,12.0145,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,MDA,Молдова,Republic of Moldova,2013,11.9902,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,MDA,Молдова,Republic of Moldova,2014,11.6833,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,MDA,Молдова,Republic of Moldova,2015,11.3543,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,MDA,Молдова,Republic of Moldova,2016,11.409,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,MDA,Молдова,Republic of Moldova,2017,11.6798,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,MDA,Молдова,Republic of Moldova,2018,11.8652,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,MDA,Молдова,Republic of Moldova,2019,11.8463,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,MDA,Молдова,Republic of Moldova,2020,12.2537,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,MDA,Молдова,Republic of Moldova,2021,12.5487,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,MDA,Молдова,Republic of Moldova,2022,13.045,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,MDA,Молдова,Republic of Moldova,2023,12.9888,actual
+1_voz_total,SA_0000001818,https://ghoapi.azureedge.net/api/SA_0000001818,MDA,Молдова,Republic of Moldova,2024,11.2884,projection
+1_voz_total,SA_0000001818,https://ghoapi.azureedge.net/api/SA_0000001818,MDA,Молдова,Republic of Moldova,2025,11.3407,projection
+1_voz_total,SA_0000001818,https://ghoapi.azureedge.net/api/SA_0000001818,MDA,Молдова,Republic of Moldova,2026,11.5042,projection
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,CMR,Камерун,Cameroon,2010,12.225,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,CMR,Камерун,Cameroon,2011,12.415,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,CMR,Камерун,Cameroon,2012,12.6595,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,CMR,Камерун,Cameroon,2013,12.8907,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,CMR,Камерун,Cameroon,2014,12.7747,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,CMR,Камерун,Cameroon,2015,12.3797,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,CMR,Камерун,Cameroon,2016,11.9917,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,CMR,Камерун,Cameroon,2017,11.7266,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,CMR,Камерун,Cameroon,2018,12.0271,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,CMR,Камерун,Cameroon,2019,12.1452,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,CMR,Камерун,Cameroon,2020,12.5127,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,CMR,Камерун,Cameroon,2021,12.5907,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,CMR,Камерун,Cameroon,2022,12.8318,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,CMR,Камерун,Cameroon,2023,12.9427,actual
+1_voz_total,SA_0000001818,https://ghoapi.azureedge.net/api/SA_0000001818,CMR,Камерун,Cameroon,2024,9.9449,projection
+1_voz_total,SA_0000001818,https://ghoapi.azureedge.net/api/SA_0000001818,CMR,Камерун,Cameroon,2025,10.031,projection
+1_voz_total,SA_0000001818,https://ghoapi.azureedge.net/api/SA_0000001818,CMR,Камерун,Cameroon,2026,10.0418,projection
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,ESP,Испания,Spain,2010,11.5081,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,ESP,Испания,Spain,2011,11.2882,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,ESP,Испания,Spain,2012,11.1282,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,ESP,Испания,Spain,2013,11.0888,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,ESP,Испания,Spain,2014,11.1685,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,ESP,Испания,Spain,2015,11.3987,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,ESP,Испания,Spain,2016,11.5824,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,ESP,Испания,Spain,2017,11.5568,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,ESP,Испания,Spain,2018,11.4892,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,ESP,Испания,Spain,2019,10.8424,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,ESP,Испания,Spain,2020,10.8721,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,ESP,Испания,Spain,2021,11.168,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,ESP,Испания,Spain,2022,11.8893,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,ESP,Испания,Spain,2023,12.0723,actual
+1_voz_total,SA_0000001818,https://ghoapi.azureedge.net/api/SA_0000001818,ESP,Испания,Spain,2024,10.6353,projection
+1_voz_total,SA_0000001818,https://ghoapi.azureedge.net/api/SA_0000001818,ESP,Испания,Spain,2025,11.0042,projection
+1_voz_total,SA_0000001818,https://ghoapi.azureedge.net/api/SA_0000001818,ESP,Испания,Spain,2026,11.0254,projection
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,LCA,Сент-Люсия,Saint Lucia,2010,11.5592,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,LCA,Сент-Люсия,Saint Lucia,2011,11.5391,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,LCA,Сент-Люсия,Saint Lucia,2012,11.1596,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,LCA,Сент-Люсия,Saint Lucia,2013,10.8958,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,LCA,Сент-Люсия,Saint Lucia,2014,10.8572,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,LCA,Сент-Люсия,Saint Lucia,2015,11.1487,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,LCA,Сент-Люсия,Saint Lucia,2016,11.4464,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,LCA,Сент-Люсия,Saint Lucia,2017,11.6724,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,LCA,Сент-Люсия,Saint Lucia,2018,11.7312,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,LCA,Сент-Люсия,Saint Lucia,2019,11.3736,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,LCA,Сент-Люсия,Saint Lucia,2020,11.3186,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,LCA,Сент-Люсия,Saint Lucia,2021,11.3131,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,LCA,Сент-Люсия,Saint Lucia,2022,11.5402,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,LCA,Сент-Люсия,Saint Lucia,2023,11.8308,actual
+1_voz_total,SA_0000001818,https://ghoapi.azureedge.net/api/SA_0000001818,LCA,Сент-Люсия,Saint Lucia,2024,9.9895,projection
+1_voz_total,SA_0000001818,https://ghoapi.azureedge.net/api/SA_0000001818,LCA,Сент-Люсия,Saint Lucia,2025,10.1659,projection
+1_voz_total,SA_0000001818,https://ghoapi.azureedge.net/api/SA_0000001818,LCA,Сент-Люсия,Saint Lucia,2026,10.1691,projection
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,RUS,Россия,Russian Federation,2010,14.4144,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,RUS,Россия,Russian Federation,2011,14.2842,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,RUS,Россия,Russian Federation,2012,14.0143,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,RUS,Россия,Russian Federation,2013,13.5048,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,RUS,Россия,Russian Federation,2014,12.7784,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,RUS,Россия,Russian Federation,2015,12.2284,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,RUS,Россия,Russian Federation,2016,11.4411,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,RUS,Россия,Russian Federation,2017,10.8532,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,RUS,Россия,Russian Federation,2018,10.2808,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,RUS,Россия,Russian Federation,2019,10.1921,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,RUS,Россия,Russian Federation,2020,10.1021,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,RUS,Россия,Russian Federation,2021,10.085,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,RUS,Россия,Russian Federation,2022,10.2242,actual
+1_voz_total,SA_0000001688,https://ghoapi.azureedge.net/api/SA_0000001688,RUS,Россия,Russian Federation,2023,10.4086,actual
+1_voz_total,SA_0000001818,https://ghoapi.azureedge.net/api/SA_0000001818,RUS,Россия,Russian Federation,2024,10.4292,projection
+1_voz_total,SA_0000001818,https://ghoapi.azureedge.net/api/SA_0000001818,RUS,Россия,Russian Federation,2025,10.4037,projection
+1_voz_total,SA_0000001818,https://ghoapi.azureedge.net/api/SA_0000001818,RUS,Россия,Russian Federation,2026,10.2687,projection
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,PRT,Португалия,Portugal,2010,11.2881,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,PRT,Португалия,Portugal,2011,10.8904,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,PRT,Португалия,Portugal,2012,9.7406,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,PRT,Португалия,Portugal,2013,9.6136,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,PRT,Португалия,Portugal,2014,10.2889,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,PRT,Португалия,Portugal,2015,10.5266,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,PRT,Португалия,Portugal,2016,11.0359,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,PRT,Португалия,Portugal,2017,11.6009,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,PRT,Португалия,Portugal,2018,11.576,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,PRT,Португалия,Portugal,2019,11.1785,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,PRT,Португалия,Portugal,2020,10.6754,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,PRT,Португалия,Portugal,2021,11.8177,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,PRT,Португалия,Portugal,2022,13.2796,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,PRT,Португалия,Portugal,2023,13.2102,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,PRT,Португалия,Portugal,2024,12.6684,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,LCA,Сент-Люсия,Saint Lucia,2010,11.9639,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,LCA,Сент-Люсия,Saint Lucia,2011,11.725,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,LCA,Сент-Люсия,Saint Lucia,2012,11.2564,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,LCA,Сент-Люсия,Saint Lucia,2013,10.7936,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,LCA,Сент-Люсия,Saint Lucia,2014,10.9093,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,LCA,Сент-Люсия,Saint Lucia,2015,11.1427,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,LCA,Сент-Люсия,Saint Lucia,2016,11.6903,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,LCA,Сент-Люсия,Saint Lucia,2017,11.8519,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,LCA,Сент-Люсия,Saint Lucia,2018,11.8815,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,LCA,Сент-Люсия,Saint Lucia,2019,11.961,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,LCA,Сент-Люсия,Saint Lucia,2020,10.4758,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,LCA,Сент-Люсия,Saint Lucia,2021,11.5767,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,LCA,Сент-Люсия,Saint Lucia,2022,11.9034,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,LCA,Сент-Люсия,Saint Lucia,2023,11.5353,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,LCA,Сент-Люсия,Saint Lucia,2024,12.6559,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,BGR,Болгария,Bulgaria,2010,10.6724,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,BGR,Болгария,Bulgaria,2011,10.9626,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,BGR,Болгария,Bulgaria,2012,11.0164,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,BGR,Болгария,Bulgaria,2013,11.0233,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,BGR,Болгария,Bulgaria,2014,10.6532,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,BGR,Болгария,Bulgaria,2015,11.3162,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,BGR,Болгария,Bulgaria,2016,11.568,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,BGR,Болгария,Bulgaria,2017,11.7287,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,BGR,Болгария,Bulgaria,2018,12.0857,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,BGR,Болгария,Bulgaria,2019,12.2717,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,BGR,Болгария,Bulgaria,2020,11.9594,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,BGR,Болгария,Bulgaria,2021,12.2316,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,BGR,Болгария,Bulgaria,2022,12.5748,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,BGR,Болгария,Bulgaria,2023,12.4879,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,BGR,Болгария,Bulgaria,2024,12.6081,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,CZE,Чехия,Czechia,2010,12.7387,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,CZE,Чехия,Czechia,2011,12.6311,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,CZE,Чехия,Czechia,2012,12.9047,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,CZE,Чехия,Czechia,2013,12.6196,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,CZE,Чехия,Czechia,2014,12.8381,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,CZE,Чехия,Czechia,2015,12.8555,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,CZE,Чехия,Czechia,2016,13.0424,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,CZE,Чехия,Czechia,2017,12.8694,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,CZE,Чехия,Czechia,2018,13.127,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,CZE,Чехия,Czechia,2019,13.2194,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,CZE,Чехия,Czechia,2020,12.8242,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,CZE,Чехия,Czechia,2021,12.8105,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,CZE,Чехия,Czechia,2022,12.8777,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,CZE,Чехия,Czechia,2023,12.6616,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,CZE,Чехия,Czechia,2024,12.5198,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,EST,Эстония,Estonia,2010,14.97,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,EST,Эстония,Estonia,2011,16.26,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,EST,Эстония,Estonia,2012,16.96,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,EST,Эстония,Estonia,2013,17.94,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,EST,Эстония,Estonia,2014,17.29,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,EST,Эстония,Estonia,2015,16.6,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,EST,Эстония,Estonia,2016,15.76,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,EST,Эстония,Estonia,2017,13.24,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,EST,Эстония,Estonia,2018,10.72,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,EST,Эстония,Estonia,2019,11.5,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,EST,Эстония,Estonia,2020,11.13,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,EST,Эстония,Estonia,2021,11.74,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,EST,Эстония,Estonia,2022,12.82,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,EST,Эстония,Estonia,2023,13.32,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,EST,Эстония,Estonia,2024,12.39,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,ROU,Румыния,Romania,2010,10.0044,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,ROU,Румыния,Romania,2011,9.582,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,ROU,Румыния,Romania,2012,9.6637,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,ROU,Румыния,Romania,2013,9.6604,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,ROU,Румыния,Romania,2014,9.5055,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,ROU,Румыния,Romania,2015,9.4792,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,ROU,Румыния,Romania,2016,9.6157,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,ROU,Румыния,Romania,2017,10.2061,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,ROU,Румыния,Romania,2018,11.0184,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,ROU,Румыния,Romania,2019,10.9141,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,ROU,Румыния,Romania,2020,10.3955,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,ROU,Румыния,Romania,2021,11.6195,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,ROU,Румыния,Romania,2022,11.5034,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,ROU,Румыния,Romania,2023,12.2724,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,ROU,Румыния,Romania,2024,12.1988,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,LVA,Латвия,Latvia,2010,9.8,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,LVA,Латвия,Latvia,2011,10.1,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,LVA,Латвия,Latvia,2012,10.3,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,LVA,Латвия,Latvia,2013,10.4,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,LVA,Латвия,Latvia,2014,10.6,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,LVA,Латвия,Latvia,2015,10.8,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,LVA,Латвия,Latvia,2016,11.3,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,LVA,Латвия,Latvia,2017,12.6,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,LVA,Латвия,Latvia,2018,13.2,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,LVA,Латвия,Latvia,2019,12.9,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,LVA,Латвия,Latvia,2020,12.6405,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,LVA,Латвия,Latvia,2021,12.3,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,LVA,Латвия,Latvia,2022,12.8058,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,LVA,Латвия,Latvia,2023,12.4,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,LVA,Латвия,Latvia,2024,12.0,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,COK,Острова Кука,Cook Islands,2010,9.4917,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,COK,Острова Кука,Cook Islands,2011,4.7814,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,COK,Острова Кука,Cook Islands,2012,11.0583,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,COK,Острова Кука,Cook Islands,2013,11.0058,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,COK,Острова Кука,Cook Islands,2014,11.0074,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,COK,Острова Кука,Cook Islands,2015,11.8616,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,COK,Острова Кука,Cook Islands,2016,11.8334,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,COK,Острова Кука,Cook Islands,2017,11.881,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,COK,Острова Кука,Cook Islands,2018,11.0421,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,COK,Острова Кука,Cook Islands,2019,11.0752,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,COK,Острова Кука,Cook Islands,2020,11.1146,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,COK,Острова Кука,Cook Islands,2021,11.1917,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,COK,Острова Кука,Cook Islands,2022,11.2253,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,COK,Острова Кука,Cook Islands,2023,11.3106,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,COK,Острова Кука,Cook Islands,2024,11.325,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,AUT,Австрия,Austria,2010,12.2096,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,AUT,Австрия,Austria,2011,11.9502,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,AUT,Австрия,Austria,2012,12.1623,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,AUT,Австрия,Austria,2013,11.9123,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,AUT,Австрия,Austria,2014,12.1355,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,AUT,Австрия,Austria,2015,11.0857,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,AUT,Австрия,Austria,2016,11.4441,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,AUT,Австрия,Austria,2017,11.4507,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,AUT,Австрия,Austria,2018,11.4526,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,AUT,Австрия,Austria,2019,11.4517,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,AUT,Австрия,Austria,2020,10.9804,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,AUT,Австрия,Austria,2021,11.3266,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,AUT,Австрия,Austria,2022,11.2079,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,AUT,Австрия,Austria,2023,11.4356,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,AUT,Австрия,Austria,2024,11.1925,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,ESP,Испания,Spain,2010,10.5254,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,ESP,Испания,Spain,2011,10.2735,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,ESP,Испания,Spain,2012,10.0466,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,ESP,Испания,Spain,2013,10.0135,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,ESP,Испания,Spain,2014,10.1739,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,ESP,Испания,Spain,2015,10.3612,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,ESP,Испания,Spain,2016,10.8067,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,ESP,Испания,Spain,2017,10.8124,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,ESP,Испания,Spain,2018,10.3047,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,ESP,Испания,Spain,2019,10.6013,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,ESP,Испания,Spain,2020,8.6112,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,ESP,Испания,Spain,2021,10.366,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,ESP,Испания,Spain,2022,11.6193,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,ESP,Испания,Spain,2023,11.1335,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,ESP,Испания,Spain,2024,11.1241,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,RUS,Россия,Russian Federation,2010,11.5987,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,RUS,Россия,Russian Federation,2011,11.5757,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,RUS,Россия,Russian Federation,2012,11.5223,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,RUS,Россия,Russian Federation,2013,10.728,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,RUS,Россия,Russian Federation,2014,9.7707,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,RUS,Россия,Russian Federation,2015,8.8493,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,RUS,Россия,Russian Federation,2016,8.6592,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,RUS,Россия,Russian Federation,2017,7.0224,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,RUS,Россия,Russian Federation,2018,6.9643,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,RUS,Россия,Russian Federation,2019,6.9145,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,RUS,Россия,Russian Federation,2020,7.0049,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,RUS,Россия,Russian Federation,2021,7.0489,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,RUS,Россия,Russian Federation,2022,7.1704,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,RUS,Россия,Russian Federation,2023,7.7024,actual
+2_who_gho_recorded,SA_0000001400,https://ghoapi.azureedge.net/api/SA_0000001400,RUS,Россия,Russian Federation,2024,7.7841,actual
